@@ -78,7 +78,7 @@
     }
     .q-text {
       font-size: 20px;
-      line-height: 2.1;
+      line-height: 2.2;
       display: flex;
       align-items: center;
       flex-wrap: wrap;
@@ -108,7 +108,7 @@
     .opt input { accent-color: var(--primary); transform: scale(1.1); }
     .opt.is-correct { background: var(--ok-bg); border-color: var(--ok-border); color: var(--ok); }
     .opt.is-wrong { background: var(--bad-bg); border-color: var(--bad-border); color: var(--bad); }
-    .math { unicode-bidi: isolate; display: inline-flex; align-items: center; gap: 3px; }
+    .math { unicode-bidi: isolate; display: inline-flex; align-items: center; gap: 2px; }
     .dec-ltr {
       direction: ltr;
       unicode-bidi: isolate;
@@ -136,10 +136,11 @@
     }
     sup {
       font-size: 0.68em;
-      line-height: 0;
-      vertical-align: super;
+      line-height: 1;
+      align-self: flex-start;
       position: relative;
-      top: -0.35em;
+      top: -0.7em;
+      margin-inline-start: 1px;
     }
     .fb {
       margin-top: 12px;
